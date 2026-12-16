@@ -229,7 +229,7 @@
 
     <!-- MediaTek sepolicy -->
     <project
-        name="CMF-Phone-1/android_device_mediatek_sepolicy_vndr"
+        name="LineageOS/android_device_mediatek_sepolicy_vndr"
         path="device/mediatek/sepolicy_vndr"
         remote="anshumanto" />
 
