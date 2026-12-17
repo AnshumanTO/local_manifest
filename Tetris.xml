@@ -210,7 +210,7 @@
 
     <!-- MediaTek -->
     <project
-        name="CMF-Phone-1/android_hardware_mediatek"
+        name="LineageOS/android_hardware_mediatek"
         path="hardware/mediatek"
         remote="anshumanto" />
 
